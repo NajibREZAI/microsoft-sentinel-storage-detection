@@ -53,3 +53,28 @@ No workspaces were visible in the selected scope.
 
 **Next action:** Provision an authorised Log Analytics
 workspace to support security monitoring.
+
+## 5. Microsoft Sentinel Assessment
+
+I examined Microsoft Sentinel to identify existing
+security monitoring instances.
+
+No Sentinel workspaces were visible in the selected
+subscription scope.
+
+![Microsoft Sentinel Assessment](../screenshots-sanitised/01-04-sentinel-workspace-readiness.png)
+
+**Next action:** Enable Microsoft Sentinel on the
+designated Log Analytics workspace.
+
+## 6. Environment Assessment Results
+
+| Assessment Area | Observed Result |
+|---|---|
+| Azure subscription | Active |
+| Resource groups | None visible |
+| Log Analytics workspaces | None visible |
+| Microsoft Sentinel | None visible |
+| Deployment permissions | Further validation required |
+| Practical evidence | Four screenshots captured |
+
