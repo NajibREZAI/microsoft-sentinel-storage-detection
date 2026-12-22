@@ -28,3 +28,15 @@ validation before implementation.
 
 **Business value:** Establishes subscription availability
 before deploying cloud security resources.
+
+## 3. Resource Group Assessment
+
+I reviewed the available Azure resource groups.
+
+No resource groups were visible within the selected
+subscription and current access scope.
+
+![Resource Group Assessment](../screenshots-sanitised/01-02-resource-group-assessment.png)
+
+**Next action:** Establish a dedicated project resource
+group, subject to authorised deployment permissions.
