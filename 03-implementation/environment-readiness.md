@@ -78,3 +78,23 @@ designated Log Analytics workspace.
 | Deployment permissions | Further validation required |
 | Practical evidence | Four screenshots captured |
 
+## 7. Lessons Learned
+
+This assessment reinforced the importance of
+understanding the existing cloud environment before
+implementing a security monitoring solution.
+
+Checking infrastructure availability, permissions
+and service dependencies helps prevent unnecessary
+deployment costs and configuration errors.
+
+## 8. Supporting Evidence
+
+I encourage prospective employers and cybersecurity
+professionals to review the screenshots above and
+explore the supporting project documentation.
+
+- [Browse All Practical Evidence](../screenshots-sanitised/)
+- [Business Requirements](../01-requirements/business-requirements.md)
+- [Project Overview](../README.md)
+
