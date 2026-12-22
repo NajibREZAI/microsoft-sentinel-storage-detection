@@ -5,3 +5,26 @@
 **Organisation:** FinRetail Global (Simulated)
 
 **Role:** SOC Analyst / Detection Engineer
+
+## 1. Business Objective
+
+Before implementing Microsoft Sentinel, I conducted
+an initial assessment of the Azure environment to
+identify available infrastructure, security monitoring
+capabilities and deployment prerequisites.
+
+This assessment establishes a baseline for the
+subsequent cloud security implementation.
+
+## 2. Azure Subscription Assessment
+
+I verified that an active Azure subscription was
+available within the authorised lab environment.
+
+Resource deployment permissions require further
+validation before implementation.
+
+![Azure Subscription Readiness](../screenshots-sanitised/01-01-azure-subscription-readiness.png)
+
+**Business value:** Establishes subscription availability
+before deploying cloud security resources.
