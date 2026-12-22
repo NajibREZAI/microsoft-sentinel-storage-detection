@@ -40,3 +40,16 @@ subscription and current access scope.
 
 **Next action:** Establish a dedicated project resource
 group, subject to authorised deployment permissions.
+
+## 4. Log Analytics Workspace Assessment
+
+I reviewed the existing Log Analytics workspaces
+to determine whether centralised log collection
+infrastructure was available.
+
+No workspaces were visible in the selected scope.
+
+![Log Analytics Assessment](../screenshots-sanitised/01-03-log-analytics-workspace-assessment.png)
+
+**Next action:** Provision an authorised Log Analytics
+workspace to support security monitoring.
