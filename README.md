@@ -73,16 +73,29 @@ architecture for the simulated environment.
 
 | Phase | Activity | Status |
 |---|---|---|
-| 01 | Environment preparation | In progress |
-| 02 | Azure storage deployment | Planned |
-| 03 | Azure Activity integration | Planned |
-| 04 | Live security monitoring | Planned |
-| 05 | KQL detection engineering | Planned |
+| 01 | Environment preparation | Completed |
+| 02 | Azure storage deployment | In progress |
+| 03 | Azure Activity integration | In progress |
+| 04 | Live security monitoring | In progress |
+| 05 | KQL detection engineering | In progress |
 | 06 | Analytics rule implementation | Planned |
 | 07 | Security validation | Planned |
 | 08 | Incident investigation | Planned |
 | 09 | Detection tuning and review | Planned |
 | 10 | Portfolio completion | Planned |
+
+## Practical Implementation and Evidence
+
+Throughout this project, I will document my technical
+implementation, security investigations and observed
+results with sanitised screenshots.
+
+
+| Phase | Documentation |
+|---|---|
+| 01 — Environment Assessment | [View Practical Implementation](03-implementation/environment-readiness.md) |
+
+[Browse All Supporting Screenshots](screenshots-sanitised/)
 
 ## Technologies
 
