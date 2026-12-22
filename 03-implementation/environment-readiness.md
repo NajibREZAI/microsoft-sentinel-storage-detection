@@ -98,3 +98,17 @@ explore the supporting project documentation.
 - [Business Requirements](../01-requirements/business-requirements.md)
 - [Project Overview](../README.md)
 
+## Environment Transition
+
+The initial environment assessment was conducted
+within a temporary Azure lab subscription.
+
+To maintain better continuity throughout the project,
+I transitioned to my authorised Azure for Students (FREE Account)
+subscription for the subsequent implementation.
+
+This allows me to manage the project infrastructure,
+monitor resource usage and continue security testing
+within a more consistent environment.
+
+![Azure Student Subscription](../screenshots-sanitised/02-00-azure-student-subscription.png)
