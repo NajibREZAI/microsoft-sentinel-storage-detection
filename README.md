@@ -86,14 +86,21 @@ architecture for the simulated environment.
 
 ## Practical Implementation and Evidence
 
-Throughout this project, I will document my technical
-implementation, security investigations and observed
-results with sanitised screenshots.
+This project demonstrates hands-on cybersecurity implementation
+within a live Microsoft Azure environment, supported by technical
+documentation, KQL queries and sanitised screenshots.
 
-| 02 — Secure Azure Storage Deployment | [View Evidence](03-implementation/azure-storage-deployment.md) |
-| 03 — Microsoft Sentinel Integration | [View Evidence](03-implementation/sentinel-integration.md) |
-| 04 — Live Security Monitoring | [View Investigation](03-implementation/live-storage-monitoring.md) |
-| 05 — KQL Detection Engineering | [View Detection Code and Testing](04-detection-engineering/) |
+| Phase | Practical Implementation | Documentation & Evidence |
+|---|---|---|
+| 01 | Environment Assessment | [View Evidence](03-implementation/environment-readiness.md) |
+| 02 | Secure Azure Storage Deployment | [View Evidence](03-implementation/azure-storage-deployment.md) |
+| 03 | Microsoft Sentinel Integration | [View Evidence](03-implementation/sentinel-integration.md) |
+| 04 | Live Cloud Security Monitoring | [View Evidence](03-implementation/live-storage-monitoring.md) |
+| 05 | KQL Detection Engineering | [View Detection Development](04-detection-engineering/) |
+
+> I invite prospective employers and cybersecurity professionals to review the practical documentation, technical implementation and supporting evidence provided throughout this repository.
+
+[Browse All Supporting Screenshots](screenshots-sanitised/)
 
 
 | Phase | Documentation |
