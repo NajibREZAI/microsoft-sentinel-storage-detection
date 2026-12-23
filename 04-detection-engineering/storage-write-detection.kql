@@ -1,0 +1,18 @@
+// Author: Najib Rezai
+// Detection: Sensitive Azure Storage Account Modification
+// Data source: AzureActivity
+// Proposed severity: Medium
+
+let MonitoredResourceId = "/subscriptions/****YOUR-SUBSCRIPTION-ID****/resourceGroups/rg-fr-soc-p04/providers/Microsoft.Storage/storageAccounts/stfrcustp04nz27";
+AzureActivity
+| where CategoryValue =~ "Administrative"
+| where OperationNameValue =~ "Microsoft.Storage/storageAccounts/write"
+| where ActivityStatusValue in~ ("Success", "Succeeded")
+| where ResourceId =~ MonitoredResourceId
+| project TimeGenerated,
+          Caller,
+          CallerIpAddress,
+          OperationNameValue,
+          ActivityStatusValue,
+          ResourceId,
+          CorrelationId
