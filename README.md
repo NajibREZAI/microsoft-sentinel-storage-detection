@@ -90,10 +90,6 @@ Throughout this project, I will document my technical
 implementation, security investigations and observed
 results with sanitised screenshots.
 
-| 02 — Secure Azure Storage Deployment || [View Implementation](03-implementation/azure-storage-deployment.md)|
-| 03 — Microsoft Sentinel Integration || [View Implementation](03-implementation/sentinel-integration.md)|
-| 04 — Live Storage Security Monitoring || [View Investigation and Evidence](03-implementation/live-storage-monitoring.md)|
-
 
 | Phase | Documentation |
 |---|---|
