@@ -98,8 +98,6 @@ documentation, KQL queries and sanitised screenshots.
 | 04 | Live Cloud Security Monitoring | [View Evidence](03-implementation/live-storage-monitoring.md) |
 | 05 | KQL Detection Engineering | [View Detection Development](04-detection-engineering/) |
 
-> I invite prospective employers and cybersecurity professionals to review the practical documentation, technical implementation and supporting evidence provided throughout this repository.
-
 [Browse All Supporting Screenshots](screenshots-sanitised/)
 
 
