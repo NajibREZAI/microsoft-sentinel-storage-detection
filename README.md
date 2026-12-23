@@ -98,14 +98,6 @@ documentation, KQL queries and sanitised screenshots.
 | 04 | Live Cloud Security Monitoring | [View Evidence](03-implementation/live-storage-monitoring.md) |
 | 05 | KQL Detection Engineering | [View Detection Development](04-detection-engineering/) |
 
-[Browse All Supporting Screenshots](screenshots-sanitised/)
-
-
-| Phase | Documentation |
-|---|---|
-| 01 — Environment Assessment | [View Practical Implementation](03-implementation/environment-readiness.md) |
-
-[Browse All Supporting Screenshots](screenshots-sanitised/)
 
 ## Technologies
 
