@@ -74,9 +74,9 @@ architecture for the simulated environment.
 | Phase | Activity | Status |
 |---|---|---|
 | 01 | Environment preparation | Completed |
-| 02 | Azure storage deployment | In progress |
-| 03 | Azure Activity integration | In progress |
-| 04 | Live security monitoring | In progress |
+| 02 | Azure storage deployment | Completed |
+| 03 | Azure Activity integration | Completed |
+| 04 | Live security monitoring | Completed |
 | 05 | KQL detection engineering | In progress |
 | 06 | Analytics rule implementation | Planned |
 | 07 | Security validation | Planned |
@@ -89,6 +89,10 @@ architecture for the simulated environment.
 Throughout this project, I will document my technical
 implementation, security investigations and observed
 results with sanitised screenshots.
+
+| 02 — Secure Azure Storage Deployment | [View Implementation](03-implementation/azure-storage-deployment.md) |
+| 03 — Microsoft Sentinel Integration | [View Implementation](03-implementation/sentinel-integration.md) |
+| 04 — Live Storage Security Monitoring | [View Investigation and Evidence](03-implementation/live-storage-monitoring.md) |
 
 
 | Phase | Documentation |
