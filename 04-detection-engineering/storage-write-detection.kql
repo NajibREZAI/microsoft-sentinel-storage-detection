@@ -16,3 +16,38 @@ AzureActivity
           ActivityStatusValue,
           ResourceId,
           CorrelationId
+
+
+
+
+### Synthetic detection tests KQL 
+datatable(
+    TestCase:string,
+    ResourceName:string,
+    Operation:string,
+    Status:string,
+    Expected:bool
+)
+[
+    "T01", "stfrcustp04nz27", "write", "Success", true,
+    "T02", "stfrcontrolp04nz27", "write", "Success", false,
+    "T03", "stfrcustp04nz27", "write", "Failed", false,
+    "T04", "stfrcustp04nz27", "read", "Success", false,
+    "T05", "stfrcustp04nz27", "write", "Started", false,
+    "T06", "STFRCUSTP04NZ27", "write", "Succeeded", true,
+    "T07", "stfrcustp04nz27/blobServices/default", "write", "Success", false,
+    "T08", "stfrcustp04nz27backup", "write", "Success", false
+]
+| extend Actual =
+    ResourceName =~ "stfrcustp04nz27"
+    and Operation =~ "write"
+    and Status in~ ("Success", "Succeeded")
+| extend TestResult = iff(Expected == Actual, "PASS", "FAIL")
+| project TestCase,
+          ResourceName,
+          Operation,
+          Status,
+          Expected,
+          Actual,
+          TestResult
+| order by TestCase asc
