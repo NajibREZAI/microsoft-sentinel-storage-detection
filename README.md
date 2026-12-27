@@ -78,10 +78,10 @@ architecture for the simulated environment.
 | 03 | Azure Activity integration | Completed |
 | 04 | Live security monitoring | Completed |
 | 05 | KQL detection engineering | Completed |
-| 06 | Analytics rule implementation | In-progress |
-| 07 | Security validation | Planning |
-| 08 | Incident investigation | Planning |
-| 09 | Detection tuning and review | Planning |
+| 06 | Analytics rule implementation | Completed |
+| 07 | Security validation | In-progress |
+| 08 | Incident investigation | In-progress |
+| 09 | Detection tuning and review | In-progress |
 | 10 | Portfolio completion | Planned |
 
 ## Practical Implementation and Evidence
@@ -97,6 +97,7 @@ documentation, KQL queries and sanitised screenshots.
 | 03 | Microsoft Sentinel Integration | [View Evidence](03-implementation/sentinel-integration.md) |
 | 04 | Live Cloud Security Monitoring | [View Evidence](03-implementation/live-storage-monitoring.md) |
 | 05 | KQL Detection Engineering | [View Detection Development](04-detection-engineering/) |
+| 06 | Automated Sentinel Analytics Rule | [View Implementation and Evidence](03-implementation/sentinel-analytics-rule.md) |
 
 
 ## Technologies
